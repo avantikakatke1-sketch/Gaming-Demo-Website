@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gaming Website</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="game.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <a class="brand" href="#home">GameZone</a>
+      <button class="menu-toggle" type="button" aria-label="Open menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="#games">Games</a></li>
+        <li><a href="#tournament">Tournament</a></li>
+        <li><a href="#team">Team</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">Competitive gaming hub</p>
+        <h1>GameKing</h1>
+        <p class="hero-copy">
+          Discover featured games, join live tournaments, meet the squad, and explore highlights from the GameKing.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#tournament">Join Tournament</a>
+          <a class="btn secondary" href="#games">View Games</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="games">
+      <div class="section-heading">
+        <p class="eyebrow">Featured titles</p>
+        <h2>Your Gaming Zone</h2>
+      </div>
+
+      <div class="game-grid">
+        <article class="game-card">
+          <img src="C:\Users\Admin\Downloads\sky racer.jpg" alt="Gaming setup with neon lights">
+          <div>
+            <h3>Sky Racers</h3>
+            <p>Race through exciting tracks, upgrade vehicles, and compete with friends.</p>
+          </div>
+        </article>
+
+        <article class="game-card">
+          <img src="C:\Users\Admin\Downloads\football stars.jpg" alt="Player using gaming controller">
+          <div>
+            <h3>Football Stars</h3>
+            <p>Play tournaments, create teams, and unlock player upgrades.</p>
+          </div>
+        </article>
+
+        <article class="game-card">
+          <img src="C:\Users\Admin\Downloads\monstar crash.jpg" alt="Retro arcade machines">
+          <div>
+            <h3>Monster Clash</h3>
+            <p>Collect monsters, build teams, and fight in battle arenas.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="tournament" id="tournament">
+      <div class="tournament-info">
+        <p class="eyebrow">Next event</p>
+        <h2>Summer Game Masters Cup</h2>
+        <p>
+          Join the competition, play matches, and earn rewards with your team.
+        </p>
+
+      
+
+      <form class="signup-form" id="signupForm">
+        <h3>Register Your Team for Tournament</h3>
+
+        <label>
+          Team Name
+          <input type="text" name="team" placeholder="Eg: Diksha Singh" required>
+        </label>
+
+        <label>
+          Captain Email
+          <input type="email" name="email" placeholder="captain@example.com" required>
+        </label>
+
+        <label>
+          Game
+          <select name="game" required>
+            <option value="">Select a game</option>
+            <option>Sky Racers</option>
+            <option>Football Stars</option>
+            <option>Monster Clash</option>
+          </select>
+        </label>
+
+        <button class="btn primary" type="submit">Submit Registration</button>
+        <p class="form-message" id="formMessage" role="status"></p>
+      </form>
+    </section>
+
+    <section class="section" id="team">
+      <div class="section-heading">
+        <p class="eyebrow">Team members</p>
+        <h2>Meet Our Champions</h2>
+      </div>
+
+      <div class="team-grid">
+        <article class="member-card">
+          <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=500&q=80" alt="Portrait of team captain">
+          <h3>Alex Stone</h3>
+          <p>Team Captain</p>
+        </article>
+
+        <article class="member-card">
+          <img src="https://images.unsplash.com/photo-1527980965255-d3b416303d12?auto=format&fit=crop&w=500&q=80" alt="Portrait of strategy coach">
+          <h3>Maya Chen</h3>
+          <p>Strategy Coach</p>
+        </article>
+
+        <article class="member-card">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=500&q=80" alt="Portrait of streamer">
+          <h3>Ryan Knox</h3>
+          <p>Live Streamer</p>
+        </article>
+
+        <article class="member-card">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=500&q=80" alt="Portrait of event manager">
+          <h3>Nina Vale</h3>
+          <p>Event Manager</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="gallery">
+      <div class="section-heading">
+        <p class="eyebrow">Gallery</p>
+        <h2>Our Highlights</h2>
+      </div>
+
+      <div class="gallery-grid">
+        <img data-category="event" src="https://images.unsplash.com/photo-1511882150382-421056c89033?auto=format&fit=crop&w=700&q=80" alt="Gaming event crowd">
+        <img data-category="setup" src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=700&q=80" alt="Gaming desk setup">
+        <img data-category="arcade" src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=700&q=80" alt="Arcade controller">
+        <img data-category="setup" src="https://images.unsplash.com/photo-1605901309584-818e25960a8f?auto=format&fit=crop&w=700&q=80" alt="Video game controller">
+        <img data-category="event" src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=700&q=80" alt="Friends playing video games">
+        <img data-category="arcade" src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=700&q=80" alt="Arcade game machines">
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; GameKing Level up together.</p>
+  </footer>
+
+  <script src="game.js"></script>
+</body>
+</html>
